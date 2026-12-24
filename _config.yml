@@ -176,6 +176,7 @@ exclude:
   - CHANGELOG
   - Capfile
   - config
+  - cv-sync
   - Dockerfile
   - Gemfile
   - Gruntfile.js

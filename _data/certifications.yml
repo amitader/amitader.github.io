@@ -1,4 +1,9 @@
 -
+  dates: "2026"
+  title: "Malware Analysis"
+  company: "John Bryce"
+  description: "Completed a 40-hour course covering static and dynamic malware analysis, IDA Pro, and OllyDbg."
+-
   dates: "Jan 2025"
   title: "Investigating Incidents With Splunk SOAR"
   company: "Splunk"

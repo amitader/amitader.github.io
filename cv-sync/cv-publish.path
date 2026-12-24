@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch the synced CV PDF for changes
+
+[Path]
+PathChanged=%h/resumes/Threat Detection Engineer/Amit Adler CV.pdf
+
+[Install]
+WantedBy=default.target

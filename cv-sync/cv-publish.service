@@ -1,0 +1,14 @@
+[Unit]
+Description=Publish the CV PDF to www.amitadler.com
+StartLimitIntervalSec=2h
+StartLimitBurst=10
+
+[Service]
+Type=oneshot
+ExecStart=%h/projects/my-website/cv-sync/publish-cv.sh
+Restart=on-failure
+RestartSec=5min
+
+# Also runs at boot, to catch changes made while the watcher was down.
+[Install]
+WantedBy=default.target
